@@ -1,0 +1,130 @@
+Rakib Hossain Sajib
+ML ENGINEER • AI RESEARCHER
++ Rangpur, Bangladesh
+
+# rakibnsajib@gmail.com
+ð rakibnsajib
+
+ +8801823517770
+
+ rakibnsajib.github.io
+
+§ rakibnsajib
+
+Education
+BSc
+
+Begum Rokeya University, Rangpur, Computer Science and Engineering
+• CGPA: 3.45 / 4.00 (as of April 2025)
+• Relevant Coursework: Machine Learning, Artificial Intelligence, Digital Image Processing, Data Structures, Algorithms, Statistics, Linear Algebra
+• Senior-year research focus: Vision-Language Models for Medical Diagnosis
+
+Jan 2020 – Present
+
+Experience
+ELITE Lab, Research Assistant
+• Focused on computer vision tasks, including projects involving Vision-Language
+Models (VLMs).
+• Conducted experiments and analysis to improve the accuracy and interpretability
+of vision models.
+• Applied cutting-edge techniques and tools to address challenging problems in the
+field of computer vision.
+
+New York, US
+Oct 2024 - Present
+
+Projects
+RecipeBot: RAG-Based Multimodal Cooking Assistant
+• Built a Retrieval-Augmented Generation (RAG) chatbot trained on a curated recipe
+dataset using FAISS for similarity search
+• Backend developed in Flask with LLaMA-4 for generation; frontend in Streamlit for
+real-time user interaction
+• Tools Used: FAISS, Flask, Streamlit, Meta LLaMA-4, Python
+
+GitHub Repository 2
+
+DDoS Defense System: Multiclass and Multidimensional Detection
+• Designed a system for DDoS attack detection and classification using CICDDoS2019
+dataset
+• Implemented Random Forest, XGBoost, MLP, KNN, and Extra Trees for multiclass
+analysis
+• Tools Used: Python, Scikit-learn, Pandas, Matplotlib
+
+GitHub Repository 2
+
+MediBot: AI-Powered Doctor with Vision and Voice
+• Built a real-time medical assistant using Gradio, LLaMA 3.2 Vision model, Whisper,
+and ElevenLabs/gTTS
+• Enabled image-based diagnosis, speech-to-text, and voice-based feedback for enhanced interaction
+• Tools Used: Python, Gradio, OpenAI Whisper, Groqcloud API
+
+GitHub Repository 2
+
+Research Interests
+Machine Learning • Deep Learning • Computer Vision • Vision-Language Models • Biomedical AI • Multimodal
+Learning
+
+Technical Skills
+Programming Languages: Python, SQL
+Machine Learning: Supervised and Unsupervised Learning, Scikit-learn, XGBoost, LightGBM, Model Evaluation, Feature
+Engineering
+Computer Vision: Transfer Learning, CNNs, TensorFlow, Pytorch, OpenCV
+Edge AI and Optimization: ONNX, TorchScript, Quantization, Pruning
+Backend Development: FastAPI, Flask, Pydantic, REST APIs, Docker, Streamlit, Gradio
+Data Science and Analysis: Pandas, NumPy, Matplotlib, Seaborn, Plotly
+Tools and Technologies: Git, Jupyter Notebook, LaTeX
+
+Publications
+• A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification
+– Accepted (QPAIN2025).
+• NeuroVision-Lite: Lightweight and Explainable Brain Tumor Diagnosis for Edge Devices – Accepted (ASYU2025,
+Türkiye).
+• SkinDisNet: A Comprehensive Clinical Image Dataset for Skin Disease Detection and Classification – Under
+Review.
+• CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle
+CAN Networks - Under Review.
+• Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning - Under Review.
+
+Soft Skills
+Research Communication • Critical Thinking • Collaboration • Adaptability • Academic Writing • Time Management
+• Leadership
+
+Certifications
+Data Science & Machine Learning with Python Certificate
+aiQuest Intelligence • Credential ID: 8655999 • Issued: March 2024
+
+Verify Credential 2
+
+IBM Data Science Professional Certificate
+IBM • Issuer: Coursera • Issued: January 2024
+
+Verify Credential 2
+
+Machine Learning Specialization
+Stanford University • Issuer: Coursera • Issued: January 2024
+
+Verify Credential 2
+
+Honors and Awards
+• 1st Prize Winner, Mobile Game App & Job Festival 2023 – Quiz Challenge
+Awarded first place in the quiz challenge held during the Mobile Game App & Job Festival 2023.
+
+2023
+
+• Featured in Newspaper for COVID-19 Chatbot Initiative
+2020
+Recognized in national media for developing a chatbot that provided pandemic-related assistance during COVID-19.
+
+Leadership & Activities
+• President, Cumilla Zilla Student Association, BRUR
+2024 – Present
+Lead and represent students from Cumilla district at Begum Rokeya University; organized academic and social events.
+• Advisory Committee Member, Bloodbag Organization
+Providing expert technical advice and strategic guidance for Bloodbag organization.
+• IT Secretary, BRUR Debate Forum
+Delivered technical support for various activities and managed digital tools and platforms.
+
+Jun 2024 – Present
+2023 – 2024
+
+
