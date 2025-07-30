@@ -64,7 +64,7 @@ export default {
         }
       },
       animation: {
-        marquee: 'marquee 40s linear infinite'
+        marquee: 'marquee 60s linear infinite'
       }
     },
   },
