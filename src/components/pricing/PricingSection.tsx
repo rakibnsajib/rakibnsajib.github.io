@@ -98,7 +98,7 @@ export const PricingSection = () => {
             period="Jan 2020 - Present"
             description="Specialized in AI/ML with focus on medical diagnosis applications"
             highlights={[
-              "CGPA: 3.45 / 4.00",
+              "CGPA: 3.48 / 4.00",
               "Machine Learning & AI",
               "Digital Image Processing"
             ]}

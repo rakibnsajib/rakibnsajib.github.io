@@ -138,7 +138,7 @@ const Index = () => {
               View My Work
             </Button>
             <Button size="lg" variant="link" className="text-white flex-1 sm:flex-none justify-center" asChild>
-              <a href="/CV.pdf" target="_blank" rel="noopener noreferrer">
+              <a href="https://drive.google.com/file/d/1cG5qIK_2GOvQEApwzeAVXbCntc9bAl3_/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                 Download CV <ArrowRight className="ml-2 w-4 h-4" />
               </a>
             </Button>

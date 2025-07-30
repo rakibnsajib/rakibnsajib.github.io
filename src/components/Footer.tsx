@@ -63,7 +63,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-4 hidden md:block">
               <h4 className="font-medium">Contact</h4>
               <ul className="space-y-2">
                 <li>

@@ -1,0 +1,38 @@
+{
+  "name": "Rakib Hossain Sajib Portfolio",
+  "short_name": "RakibNSajib",
+  "description": "ML Engineer & AI Researcher specializing in Computer Vision and Biomedical AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ed97",
+  "icons": [
+    {
+      "src": "/brain-favicon.svg",
+      "sizes": "32x32 16x16",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/brain-favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/brain-favicon.svg",
+      "sizes": "512x512", 
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["portfolio", "technology", "ai", "machine-learning"],
+  "lang": "en",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "/og-image.svg",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "label": "Portfolio Homepage"
+    }
+  ]
+}
