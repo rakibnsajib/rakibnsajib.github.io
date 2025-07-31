@@ -25,9 +25,9 @@ const ExperienceCard = ({
           Current
         </span>
       )}
-      <h3 className="text-xl font-medium mb-2">{title}</h3>
+      <h3 className="text-lg font-medium mb-2">{title}</h3>
       <div className="mb-4">
-        <span className="text-lg font-semibold text-primary">{organization}</span>
+        <span className="text-base font-semibold text-primary">{organization}</span>
         <p className="text-sm text-gray-400">{period}</p>
       </div>
       <p className="text-gray-400 mb-6">{description}</p>
@@ -53,9 +53,9 @@ export const PricingSection = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6"
           >
-            Professional{" "}
+            <span className="block sm:inline">Professional</span>{" "}
             <span className="text-gradient font-medium">Experience</span>
           </motion.h2>
         </div>
@@ -84,9 +84,9 @@ export const PricingSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6"
           >
-            Academic{" "}
+            <span className="block sm:inline">Academic</span>{" "}
             <span className="text-gradient font-medium">Background</span>
           </motion.h2>
         </div>
@@ -113,39 +113,39 @@ export const PricingSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6"
           >
-            Research{" "}
+            <span className="block sm:inline">Research</span>{" "}
             <span className="text-gradient font-medium">Publications</span>
           </motion.h2>
         </div>
 
         <div className="grid grid-cols-1 gap-6 max-w-6xl mx-auto">
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-lg font-medium mb-2 text-green-400">✓ Accepted</h3>
-            <h4 className="text-base md:text-xl font-semibold mb-2">A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification</h4>
+            <h3 className="text-sm md:text-base font-medium mb-2 text-green-400">✓ Accepted</h3>
+            <h4 className="text-base md:text-lg font-semibold mb-2">A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification</h4>
             <p className="text-sm md:text-base text-gray-400 mb-2">QPAIN2025</p>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-lg font-medium mb-2 text-green-400">✓ Accepted</h3>
-            <h4 className="text-base md:text-xl font-semibold mb-2">NeuroVision-Lite: Lightweight and Explainable Brain Tumor Diagnosis for Edge Devices</h4>
+            <h3 className="text-sm md:text-base font-medium mb-2 text-green-400">✓ Accepted</h3>
+            <h4 className="text-base md:text-lg font-semibold mb-2">NeuroVision-Lite: Lightweight and Explainable Brain Tumor Diagnosis for Edge Devices</h4>
             <p className="text-sm md:text-base text-gray-400 mb-2">ASYU2025, Türkiye</p>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-lg font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-xl font-semibold mb-2">SkinDisNet: A Comprehensive Clinical Image Dataset for Skin Disease Detection and Classification</h4>
+            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
+            <h4 className="text-base md:text-lg font-semibold mb-2">SkinDisNet: A Comprehensive Clinical Image Dataset for Skin Disease Detection and Classification</h4>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-lg font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-xl font-semibold mb-2">CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle CAN Networks</h4>
+            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
+            <h4 className="text-base md:text-lg font-semibold mb-2">CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle CAN Networks</h4>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-lg font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-xl font-semibold mb-2">Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning</h4>
+            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
+            <h4 className="text-base md:text-lg font-semibold mb-2">Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning</h4>
           </div>
         </div>
       </div>
@@ -157,9 +157,10 @@ export const PricingSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-6"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6"
           >
-            Professional <span className="text-gradient font-medium">Certifications</span>
+            <span className="block sm:inline">Professional</span>{" "}
+            <span className="text-gradient font-medium">Certifications</span>
           </motion.h2>
         </div>
 

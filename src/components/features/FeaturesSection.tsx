@@ -6,10 +6,10 @@ export const FeaturesSection = () => {
     <section className="container px-4 py-12 md:py-24">
       {/* Header Section */}
       <div className="max-w-2xl mb-12 md:mb-20">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-6 tracking-tight text-left">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6 tracking-tight text-left">
           Featured <span className="text-gradient font-medium">Projects</span>
         </h2>
-        <p className="text-lg md:text-xl text-gray-400 text-left">
+        <p className="text-base md:text-lg text-gray-400 text-left">
           Explore my portfolio of machine learning projects, from computer vision to biomedical AI and multimodal systems.
         </p>
       </div>
@@ -24,7 +24,7 @@ export const FeaturesSection = () => {
               {/* Project Info */}
               <div className="flex items-center gap-3 mb-3">
                 <div className="text-primary">{feature.icon}</div>
-                <h3 className="text-xl font-semibold text-white">{feature.title}</h3>
+                <h3 className="text-lg font-semibold text-white">{feature.title}</h3>
               </div>
               <p className="text-gray-400 text-base">{feature.description}</p>
             </div>

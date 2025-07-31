@@ -19,8 +19,30 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['Geist', 'sans-serif'],
-        inter: ['Inter', 'sans-serif'],
+        sans: [
+          'JetBrains Mono',
+          'Fira Code', 
+          'SF Mono',
+          'Monaco',
+          'Inconsolata',
+          'Roboto Mono',
+          'Source Code Pro',
+          'Menlo',
+          'Consolas',
+          'monospace'
+        ],
+        mono: [
+          'JetBrains Mono',
+          'Fira Code',
+          'SF Mono', 
+          'Monaco',
+          'Inconsolata',
+          'Roboto Mono',
+          'Source Code Pro',
+          'Menlo',
+          'Consolas',
+          'monospace'
+        ],
       },
       colors: {
         border: "hsl(var(--border))",

@@ -22,7 +22,7 @@ const LogoCarousel = () => {
     <div className="w-full bg-background/50 backdrop-blur-sm py-4 md:py-8 mt-6 md:mt-16">
       <div className="container px-4">
         <div className="text-center mb-4 md:mb-6">
-          <h3 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium text-gray-400 mb-1">Technologies & Frameworks</h3>
+          <h3 className="text-base sm:text-lg md:text-xl lg:text-2xl font-medium text-gray-400 mb-1">Technologies & Frameworks</h3>
           <p className="text-xs md:text-sm text-gray-500">Powered by cutting-edge AI and ML tools</p>
         </div>
         

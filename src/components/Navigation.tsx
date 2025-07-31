@@ -84,7 +84,7 @@ const Navigation = () => {
               size="sm"
               className="button-gradient"
             >
-              Contact me
+              Contact Me
             </Button>
           </div>
 
@@ -102,7 +102,7 @@ const Navigation = () => {
                     <a
                       key={item.name}
                       href={item.href}
-                      className="text-lg text-muted-foreground hover:text-foreground transition-colors"
+                      className="text-base text-muted-foreground hover:text-foreground transition-colors"
                       onClick={(e) => {
                         e.preventDefault();
                         setIsMobileMenuOpen(false);
@@ -121,7 +121,7 @@ const Navigation = () => {
                     }}
                     className="button-gradient mt-4"
                   >
-                    Contact me
+                    Contact Me
                   </Button>
                 </div>
               </SheetContent>

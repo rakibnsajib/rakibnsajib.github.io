@@ -8,8 +8,8 @@ const Footer = () => {
         <div className="glass glass-hover rounded-xl p-4 md:p-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
             <div className="space-y-3 md:space-y-4">
-              <h3 className="font-medium text-lg">Rakib Hossain Sajib</h3>
-              <p className="text-sm text-muted-foreground">
+              <h3 className="mono-title text-lg">Rakib Hossain Sajib</h3>
+              <p className="mono-text text-sm text-muted-foreground leading-relaxed">
                 ML Engineer & AI Researcher building innovative solutions for real-world challenges.
               </p>
               <div className="flex space-x-4">
@@ -37,15 +37,15 @@ const Footer = () => {
             </div>
 
             <div className="space-y-4 hidden md:block">
-              <h4 className="font-medium">Research</h4>
+              <h4 className="mono-title text-base">Research</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="#projects" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="#projects" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     Projects
                   </a>
                 </li>
                 <li>
-                  <a href="#experience" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="#experience" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     Publications
                   </a>
                 </li>
@@ -53,15 +53,15 @@ const Footer = () => {
             </div>
 
             <div className="space-y-4 hidden md:block">
-              <h4 className="font-medium">Expertise</h4>
+              <h4 className="mono-title text-base">Expertise</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="#" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     Computer Vision
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="#" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     Biomedical AI
                   </a>
                 </li>
@@ -69,15 +69,15 @@ const Footer = () => {
             </div>
 
             <div className="space-y-4 hidden md:block">
-              <h4 className="font-medium">Contact</h4>
+              <h4 className="mono-title text-base">Contact</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="mailto:rakibnsajib@gmail.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="mailto:rakibnsajib@gmail.com" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     rakibnsajib@gmail.com
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+8801823517770" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <a href="tel:+8801823517770" className="mono-text text-sm text-muted-foreground hover:text-primary transition-colors">
                     +880 182 351 7770
                   </a>
                 </li>
@@ -86,7 +86,7 @@ const Footer = () => {
           </div>
 
           <div className="mt-4 md:mt-8 pt-4 md:pt-8 border-t border-white/10">
-            <p className="text-sm text-muted-foreground text-center">
+            <p className="mono-text text-sm text-muted-foreground text-center">
               © {new Date().getFullYear()} Rakib Hossain Sajib. All rights reserved.
             </p>
           </div>

@@ -54,8 +54,8 @@ const TestimonialsSection = () => {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-center mb-8 md:mb-16"
         >
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mb-4">Trusted by Researchers</h2>
-          <p className="text-muted-foreground text-lg">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-4">Trusted by Researchers</h2>
+          <p className="text-muted-foreground text-base">
             Collaborating with leading researchers and engineers in AI
           </p>
         </motion.div>

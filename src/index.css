@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.geist-ui.dev/font.css');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -35,8 +35,11 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-feature-settings: "rlig" 1, "calt" 1;
+    @apply bg-background text-foreground font-mono antialiased;
+    font-feature-settings: "liga" 1, "calt" 1;
+    letter-spacing: 0.005em;
+    font-variant-ligatures: normal;
+    font-size: 14px;
   }
 }
 
@@ -75,4 +78,25 @@
 
 .bg-gradient-radial {
   background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+/* Monospace-specific styles */
+.mono-title {
+  @apply font-mono font-normal tracking-normal;
+  letter-spacing: 0.01em;
+}
+
+.mono-text {
+  @apply font-mono font-normal;
+  letter-spacing: 0.005em;
+}
+
+.mono-code {
+  @apply font-mono text-sm font-normal;
+  letter-spacing: 0.01em;
+}
+
+.mono-display {
+  @apply font-mono font-light tracking-normal;
+  letter-spacing: 0.02em;
 }
