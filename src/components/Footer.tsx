@@ -3,11 +3,11 @@ import { Button } from "./ui/button";
 
 const Footer = () => {
   return (
-    <footer className="w-full py-12 mt-20">
+    <footer className="w-full py-6 md:py-12 mt-8 md:mt-20">
       <div className="container px-4">
-        <div className="glass glass-hover rounded-xl p-8">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="space-y-4">
+        <div className="glass glass-hover rounded-xl p-4 md:p-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
+            <div className="space-y-3 md:space-y-4">
               <h3 className="font-medium text-lg">Rakib Hossain Sajib</h3>
               <p className="text-sm text-muted-foreground">
                 ML Engineer & AI Researcher building innovative solutions for real-world challenges.
@@ -28,10 +28,15 @@ const Footer = () => {
                     <Linkedin className="w-4 h-4" />
                   </a>
                 </Button>
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="https://www.kaggle.com/rakibhossainsajib" target="_blank" rel="noopener noreferrer">
+                    <span className="w-4 h-4 flex items-center justify-center font-bold text-sm">k</span>
+                  </a>
+                </Button>
               </div>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-4 hidden md:block">
               <h4 className="font-medium">Research</h4>
               <ul className="space-y-2">
                 <li>
@@ -47,7 +52,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-4 hidden md:block">
               <h4 className="font-medium">Expertise</h4>
               <ul className="space-y-2">
                 <li>
@@ -80,7 +85,7 @@ const Footer = () => {
             </div>
           </div>
 
-          <div className="mt-8 pt-8 border-t border-white/10">
+          <div className="mt-4 md:mt-8 pt-4 md:pt-8 border-t border-white/10">
             <p className="text-sm text-muted-foreground text-center">
               © {new Date().getFullYear()} Rakib Hossain Sajib. All rights reserved.
             </p>
