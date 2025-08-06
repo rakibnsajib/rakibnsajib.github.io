@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Check } from "lucide-react";
+import { Check, Award, Trophy, Star, Newspaper } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CardSpotlight } from "./CardSpotlight";
 
@@ -240,48 +240,77 @@ export const PricingSection = () => {
 
         <div className="grid grid-cols-1 gap-6 max-w-6xl mx-auto">
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
-              <div className="flex-1">
-                <h3 className="text-base md:text-lg font-semibold mb-2">Best Paper Award</h3>
-                <p className="text-sm md:text-base text-green-400 mb-2">2025 IEEE International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)</p>
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-4">
+              <div className="flex items-start gap-3 flex-1">
+                <div className="flex flex-col items-center gap-2">
+                  <div className="p-2 bg-green-500/10 border border-green-500/20 rounded-lg">
+                    <Award className="w-5 h-5 text-green-400" />
+                  </div>
+                  <span className="text-xs text-gray-400 md:hidden">2025</span>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-base md:text-lg font-semibold mb-2">Best Paper Award</h3>
+                  <p className="text-sm md:text-base text-green-400 mb-2">2025 IEEE International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)</p>
+                </div>
               </div>
-              <span className="text-sm text-gray-400 md:text-base">2025</span>
+              <span className="text-sm text-gray-400 md:text-base hidden md:block">2025</span>
             </div>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
-              <div className="flex-1">
-                <h3 className="text-base md:text-lg font-semibold mb-2">Kaggle Notebook Expert</h3>
-                <p className="text-sm md:text-base text-primary mb-2">Rank: 1,493 out of 52,028</p>
-                <p className="text-sm text-gray-400">
-                  <a href="https://www.kaggle.com/rakibhossainsajib" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-green-300 transition-colors">
-                    View Kaggle Profile →
-                  </a>
-                </p>
+              <div className="flex items-start gap-3 flex-1">
+                <div className="p-2 bg-primary/10 border border-primary/20 rounded-lg">
+                  <Star className="w-5 h-5 text-primary" />
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-base md:text-lg font-semibold mb-2">Kaggle Notebook Expert</h3>
+                  <p className="text-sm md:text-base text-primary mb-2">Rank: 1,493 out of 52,028</p>
+                  <p className="text-sm text-gray-400">
+                    <a href="https://www.kaggle.com/rakibhossainsajib" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-green-300 transition-colors">
+                      View Kaggle Profile →
+                    </a>
+                  </p>
+                </div>
               </div>
             </div>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
-              <div className="flex-1">
-                <h3 className="text-base md:text-lg font-semibold mb-2">1st Prize Winner</h3>
-                <p className="text-sm md:text-base text-green-400 mb-2">Mobile Game App & Job Festival 2023 – Quiz Challenge</p>
-                <p className="text-sm md:text-base text-gray-400">Awarded first place in the quiz challenge held during the Mobile Game App & Job Festival 2023.</p>
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-4">
+              <div className="flex items-start gap-3 flex-1">
+                <div className="flex flex-col items-center gap-2">
+                  <div className="p-2 bg-yellow-500/10 border border-yellow-500/20 rounded-lg">
+                    <Trophy className="w-5 h-5 text-yellow-400" />
+                  </div>
+                  <span className="text-xs text-gray-400 md:hidden">2023</span>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-base md:text-lg font-semibold mb-2">1st Prize Winner</h3>
+                  <p className="text-sm md:text-base text-green-400 mb-2">Mobile Game App & Job Festival 2023 – Quiz Challenge</p>
+                  <p className="text-sm md:text-base text-gray-400">Awarded first place in the quiz challenge held during the Mobile Game App & Job Festival 2023.</p>
+                </div>
               </div>
-              <span className="text-sm text-gray-400 md:text-base">2023</span>
+              <span className="text-sm text-gray-400 md:text-base hidden md:block">2023</span>
             </div>
           </div>
           
           <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
-              <div className="flex-1">
-                <h3 className="text-base md:text-lg font-semibold mb-2">Featured in Newspaper</h3>
-                <p className="text-sm md:text-base text-primary mb-2">COVID-19 Chatbot Initiative</p>
-                <p className="text-sm md:text-base text-gray-400">Recognized in national media for developing a chatbot that provided pandemic-related assistance during COVID-19.</p>
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-4">
+              <div className="flex items-start gap-3 flex-1">
+                <div className="flex flex-col items-center gap-2">
+                  <div className="p-2 bg-blue-500/10 border border-blue-500/20 rounded-lg">
+                    <Newspaper className="w-5 h-5 text-blue-400" />
+                  </div>
+                  <span className="text-xs text-gray-400 md:hidden">2020</span>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-base md:text-lg font-semibold mb-2">Featured in Newspaper</h3>
+                  <p className="text-sm md:text-base text-primary mb-2">COVID-19 Chatbot Initiative</p>
+                  <p className="text-sm md:text-base text-gray-400">Recognized in national media for developing a chatbot that provided pandemic-related assistance during COVID-19.</p>
+                </div>
               </div>
-              <span className="text-sm text-gray-400 md:text-base">2020</span>
+              <span className="text-sm text-gray-400 md:text-base hidden md:block">2020</span>
             </div>
           </div>
         </div>

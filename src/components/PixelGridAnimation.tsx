@@ -74,11 +74,6 @@ const PixelGridAnimation = () => {
           )}
         </div>
 
-        {/* Coordinate Label */}
-        <div className="absolute bottom-1 left-2 text-xs font-mono text-green-400/80">
-          [AI_VIZ]
-        </div>
-
         {/* Scanning Line Effect */}
         <motion.div
           className="absolute inset-0 border-l-2 border-cyan-400/60"
