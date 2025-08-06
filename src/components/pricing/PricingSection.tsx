@@ -223,6 +223,69 @@ export const PricingSection = () => {
           </div>
         </div>
       </div>
+
+      {/* Honors and Awards Section */}
+      <div className="mt-32">
+        <div className="max-w-2xl mx-auto text-center mb-12">
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal mb-6"
+          >
+            <span className="block sm:inline">Honors and</span>{" "}
+            <span className="text-gradient font-medium">Awards</span>
+          </motion.h2>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 max-w-6xl mx-auto">
+          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
+              <div className="flex-1">
+                <h3 className="text-base md:text-lg font-semibold mb-2">Best Paper Award</h3>
+                <p className="text-sm md:text-base text-green-400 mb-2">2025 IEEE International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)</p>
+              </div>
+              <span className="text-sm text-gray-400 md:text-base">2025</span>
+            </div>
+          </div>
+          
+          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
+              <div className="flex-1">
+                <h3 className="text-base md:text-lg font-semibold mb-2">Kaggle Notebook Expert</h3>
+                <p className="text-sm md:text-base text-primary mb-2">Rank: 1,493 out of 52,028</p>
+                <p className="text-sm text-gray-400">
+                  <a href="https://www.kaggle.com/rakibhossainsajib" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-green-300 transition-colors">
+                    View Kaggle Profile →
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
+              <div className="flex-1">
+                <h3 className="text-base md:text-lg font-semibold mb-2">1st Prize Winner</h3>
+                <p className="text-sm md:text-base text-green-400 mb-2">Mobile Game App & Job Festival 2023 – Quiz Challenge</p>
+                <p className="text-sm md:text-base text-gray-400">Awarded first place in the quiz challenge held during the Mobile Game App & Job Festival 2023.</p>
+              </div>
+              <span className="text-sm text-gray-400 md:text-base">2023</span>
+            </div>
+          </div>
+          
+          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-4">
+              <div className="flex-1">
+                <h3 className="text-base md:text-lg font-semibold mb-2">Featured in Newspaper</h3>
+                <p className="text-sm md:text-base text-primary mb-2">COVID-19 Chatbot Initiative</p>
+                <p className="text-sm md:text-base text-gray-400">Recognized in national media for developing a chatbot that provided pandemic-related assistance during COVID-19.</p>
+              </div>
+              <span className="text-sm text-gray-400 md:text-base">2020</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   );
 };
