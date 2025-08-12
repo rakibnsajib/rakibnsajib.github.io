@@ -6,40 +6,10 @@ import { Card } from "./ui/card";
 
 const testimonials = [
   {
-    name: "Dr. Sarah Chen",
-    role: "AI Research Director",
-    image: "https://avatars.githubusercontent.com/u/1234567?v=4",
-    content: "Rakib's work on Vision-Language Models for medical diagnosis shows exceptional promise. His ability to combine technical expertise with practical applications is remarkable."
-  },
-  {
-    name: "Prof. Michael Rodriguez",
-    role: "Computer Vision Professor",
+    name: "Dr. Prodip Kumar Sarker",
+    role: "Associate Professor, Begum Rokeya University, Rangpur",
     image: "https://avatars.githubusercontent.com/u/2345678?v=4",
     content: "His research on explainable AI for autism spectrum disorder identification demonstrates both technical depth and social impact. A truly dedicated researcher."
-  },
-  {
-    name: "Dr. Emily Zhang",
-    role: "Medical AI Specialist",
-    image: "https://avatars.githubusercontent.com/u/3456789?v=4",
-    content: "The lightweight brain tumor diagnosis system Rakib developed for edge devices is innovative and practical. His focus on real-world deployment is impressive."
-  },
-  {
-    name: "James Wilson",
-    role: "ML Engineering Lead",
-    image: "https://avatars.githubusercontent.com/u/4567890?v=4",
-    content: "Working with Rakib on the RAG-based chatbot project was excellent. His understanding of both traditional ML and modern LLM techniques is outstanding."
-  },
-  {
-    name: "Dr. Lisa Thompson",
-    role: "Biomedical Researcher",
-    image: "https://avatars.githubusercontent.com/u/5678901?v=4",
-    content: "Rakib's contribution to our skin disease detection research has been invaluable. His technical skills and research methodology are top-notch."
-  },
-  {
-    name: "Alex Kumar",
-    role: "Senior Data Scientist",
-    image: "https://avatars.githubusercontent.com/u/6789012?v=4",
-    content: "His work on DDoS defense systems showcases his versatility across different domains. Rakib consistently delivers high-quality research and implementations."
   }
 ];
 
