@@ -22,7 +22,7 @@ Begum Rokeya University, Rangpur, Computer Science and Engineering
 Jan 2020 – Present
 
 Experience
-ELITE Lab, Research Assistant
+ELITE Research Lab LLC, Senior Research Associate
 • Focused on computer vision tasks, including projects involving Vision-Language
 Models (VLMs).
 • Conducted experiments and analysis to improve the accuracy and interpretability

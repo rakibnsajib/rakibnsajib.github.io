@@ -140,8 +140,8 @@ export const PricingSection = () => {
 
         <div className="max-w-2xl mx-auto mb-8 md:mb-16">
           <ExperienceCard
-            title="Research Assistant"
-            organization="ELITE Lab"
+            title="Senior Research Associate"
+            organization="ELITE Research Lab LLC"
             period="Oct 2024 - Present"
             description="Focused on computer vision tasks involving Vision-Language Models (VLMs)"
             highlights={[
