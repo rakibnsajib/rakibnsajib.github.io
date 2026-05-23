@@ -1,7 +1,85 @@
 import { motion } from "framer-motion";
 import { Check, Award, Trophy, Star, Newspaper } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { CardSpotlight } from "./CardSpotlight";
+
+const publications = [
+  {
+    title: "NeuroVLM: A Contrastive Vision-Language Model for Medical Reasoning in Alzheimer's Disease Diagnosis",
+    authors: "Rakib Hossain Sajib, Md. Baharul Islam, Md. Kishor Morol, and Marjia Sultana",
+    venue: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops",
+    details: "2026, pp. 405-414",
+    href: "https://openaccess.thecvf.com/content/WACV2026W/P2P/html/Sajib_NeuroVLM_A_Contrastive_Vision-Language_Model_for_Medical_Reasoning_in_Alzheimers_WACVW_2026_paper.html",
+    linkLabel: "WACV 2026 Open Access",
+  },
+  {
+    title: "A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification",
+    authors: "Rakib Hossain Sajib, Prodip Kumar Sarker, Md. Rokon Mia, and Mohammad Sakib Mahmood",
+    venue: "International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)",
+    details: "2025, pp. 1-6",
+    href: "https://doi.org/10.1109/QPAIN66474.2025.11171692",
+    linkLabel: "doi: 10.1109/QPAIN66474.2025.11171692",
+    badge: "Best Paper Award",
+  },
+  {
+    title: "NeuroVision-Lite: A Lightweight and Explainable Deep Learning Framework for Brain Tumor Detection on Edge Devices",
+    authors: "Rakib Hossain Sajib, Md. Rokon Mia, and Md. Baharul Islam",
+    venue: "Innovations in Intelligent Systems and Applications (ASYU)",
+    details: "2025, pp. 1-6",
+    href: "https://doi.org/10.1109/ASYU67174.2025.11208381",
+    linkLabel: "doi: 10.1109/ASYU67174.2025.11208381",
+    badge: "Best Paper Award",
+  },
+  {
+    title: "Medical Visual Question Answering with Multimodal: A Systematic Mini Review (2023-2026)",
+    authors: "Maimuna Biswas Noshin, Monoronjon Dutta, Md. Nadim Kaysar, Rakib Hossain Sajib, Md. Jakir Hossen, Dip Nandi, Abdullah Al Jubair, and Mashiour Rahman",
+    venue: "Frontiers in Digital Health",
+    details: "vol. 8, 2026",
+    href: "https://doi.org/10.3389/fdgth.2026.1848710",
+    linkLabel: "doi: 10.3389/fdgth.2026.1848710",
+    badge: "Q1",
+  },
+  {
+    title: "SkinDisNet: A Comprehensive Dataset of Clinical Images and Metadata for Skin Disease Detection and Classification",
+    authors: "Marjia Sultana, Rakib Hossain Sajib, Iffat Ara Badhan, Mizu Ahmed, and Moumita Yasmin Bushra",
+    venue: "Data in Brief",
+    details: "vol. 63, article 112239, 2025",
+    href: "https://doi.org/10.1016/j.dib.2025.112239",
+    linkLabel: "doi: 10.1016/j.dib.2025.112239",
+    badge: "Q1",
+  },
+  {
+    title: "CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle CAN Networks",
+    authors: "Rakib Hossain Sajib, Md. Rokon Mia, Prodip Kumar Sarker, Abdullah Al Noman, and Md. Arifur Rahman",
+    venue: "International Conference on Computer and Information Technology (ICCIT)",
+    details: "2025",
+    href: "https://doi.org/10.1109/ICCIT68739.2025.11491245",
+    linkLabel: "doi: 10.1109/ICCIT68739.2025.11491245",
+  },
+  {
+    title: "Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning",
+    authors: "Md. Rokon Mia, Rakib Hossain Sajib, Abdullah Al Noman, Abir Ahmed, and B. M. Taslimul Haque",
+    venue: "International Conference on Computer and Information Technology (ICCIT)",
+    details: "2025",
+    href: "https://doi.org/10.1109/ICCIT68739.2025.11490231",
+    linkLabel: "doi: 10.1109/ICCIT68739.2025.11490231",
+  },
+  {
+    title: "VLAgeBench: Benchmarking Large Vision-Language Models for Zero-Shot Human Age Estimation",
+    authors: "Rakib Hossain Sajib, Md. Kishor Morol, Rajan Das Gupta, Mohammad Sakib Mahmood, and Shuvra Smaran Das",
+    venue: "International Conference on Computer and Information Technology (ICCIT)",
+    details: "2025",
+    href: "https://doi.org/10.1109/ICCIT68739.2025.11490216",
+    linkLabel: "doi: 10.1109/ICCIT68739.2025.11490216",
+  },
+  {
+    title: "An Explainable Ensemble Learning Framework for Crop Classification with Optimized Feature Pyramids and Deep Networks",
+    authors: "Syed Rayhan Masud, SK Muktadir Hossain, Md. Ridoy Sarkar, Mohammad Sakib Mahmood, Md. Kishor Morol, and Rakib Hossain Sajib",
+    venue: "International Conference on Computer and Information Technology (ICCIT)",
+    details: "2025",
+    href: "https://doi.org/10.1109/ICCIT68739.2025.11491657",
+    linkLabel: "doi: 10.1109/ICCIT68739.2025.11491657",
+  },
+];
 
 const ExperienceCard = ({
   title,
@@ -121,32 +199,35 @@ export const PricingSection = () => {
         </div>
 
         <div className="grid grid-cols-1 gap-6 max-w-6xl mx-auto">
-          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-base font-medium mb-2 text-green-400">✓ Accepted</h3>
-            <h4 className="text-base md:text-lg font-semibold mb-2">A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification</h4>
-            <p className="text-sm md:text-base text-gray-400 mb-2">QPAIN2025</p>
-          </div>
-          
-          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-base font-medium mb-2 text-green-400">✓ Accepted</h3>
-            <h4 className="text-base md:text-lg font-semibold mb-2">NeuroVision-Lite: Lightweight and Explainable Brain Tumor Diagnosis for Edge Devices</h4>
-            <p className="text-sm md:text-base text-gray-400 mb-2">ASYU2025, Türkiye</p>
-          </div>
-          
-          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-lg font-semibold mb-2">SkinDisNet: A Comprehensive Clinical Image Dataset for Skin Disease Detection and Classification</h4>
-          </div>
-          
-          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-lg font-semibold mb-2">CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle CAN Networks</h4>
-          </div>
-          
-          <div className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-yellow-500/30 hover:shadow-lg hover:shadow-yellow-500/10 hover:-translate-y-1 cursor-pointer">
-            <h3 className="text-sm md:text-base font-medium mb-2 text-yellow-400">⏳ Under Review</h3>
-            <h4 className="text-base md:text-lg font-semibold mb-2">Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning</h4>
-          </div>
+          {publications.map((publication) => (
+            <div
+              key={publication.title}
+              className="p-4 md:p-6 bg-black/40 backdrop-blur-xl border border-white/10 rounded-xl transition-all duration-300 hover:bg-black/60 hover:border-green-500/30 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1"
+            >
+              <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
+                <div className="flex-1">
+                  <h4 className="text-base md:text-lg font-semibold mb-2">{publication.title}</h4>
+                  <p className="text-sm md:text-base text-gray-300 mb-2">{publication.authors}</p>
+                  <p className="text-sm md:text-base text-gray-400 mb-3">
+                    <span className="italic">{publication.venue}</span>, {publication.details}.
+                  </p>
+                  <a
+                    href={publication.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm md:text-base text-green-400 hover:text-green-300 transition-colors"
+                  >
+                    {publication.linkLabel}
+                  </a>
+                </div>
+                {publication.badge && (
+                  <span className="text-xs md:text-sm font-medium bg-green-500/10 text-green-400 border border-green-500/20 rounded-full px-3 py-1 w-fit shrink-0">
+                    {publication.badge}
+                  </span>
+                )}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

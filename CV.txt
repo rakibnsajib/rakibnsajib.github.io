@@ -75,15 +75,38 @@ Data Science and Analysis: Pandas, NumPy, Matplotlib, Seaborn, Plotly
 Tools and Technologies: Git, Jupyter Notebook, LaTeX
 
 Publications
-• A SHAP-Guided Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification
-– Accepted (QPAIN2025).
-• NeuroVision-Lite: Lightweight and Explainable Brain Tumor Diagnosis for Edge Devices – Accepted (ASYU2025,
-Türkiye).
-• SkinDisNet: A Comprehensive Clinical Image Dataset for Skin Disease Detection and Classification – Under
-Review.
-• CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle
-CAN Networks - Under Review.
-• Improving Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning - Under Review.
+• Rakib Hossain Sajib, Md. Baharul Islam, Md. Kishor Morol, and Marjia Sultana. "NeuroVLM: A Contrastive
+Vision-Language Model for Medical Reasoning in Alzheimer's Disease Diagnosis." Proceedings of the IEEE/CVF
+Winter Conference on Applications of Computer Vision (WACV) Workshops, 2026, pp. 405-414.
+Available at: https://openaccess.thecvf.com/content/WACV2026W/P2P/html/Sajib_NeuroVLM_A_Contrastive_Vision-Language_Model_for_Medical_Reasoning_in_Alzheimers_WACVW_2026_paper.html
+• Rakib Hossain Sajib, Prodip Kumar Sarker, Md. Rokon Mia, and Mohammad Sakib Mahmood. "A SHAP-Guided
+Ensemble Learning Framework for Explainable Autism Spectrum Disorder Identification." International Conference
+on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN), 2025, pp. 1-6.
+doi: 10.1109/QPAIN66474.2025.11171692. Best Paper Award.
+• Rakib Hossain Sajib, Md. Rokon Mia, and Md. Baharul Islam. "NeuroVision-Lite: A Lightweight and Explainable
+Deep Learning Framework for Brain Tumor Detection on Edge Devices." Innovations in Intelligent Systems and
+Applications (ASYU), 2025, pp. 1-6. doi: 10.1109/ASYU67174.2025.11208381. Best Paper Award.
+• Maimuna Biswas Noshin, Monoronjon Dutta, Md. Nadim Kaysar, Rakib Hossain Sajib, Md. Jakir Hossen,
+Dip Nandi, Abdullah Al Jubair, and Mashiour Rahman. "Medical Visual Question Answering with Multimodal:
+A Systematic Mini Review (2023-2026)." Frontiers in Digital Health, vol. 8, 2026.
+doi: 10.3389/fdgth.2026.1848710. Q1.
+• Marjia Sultana, Rakib Hossain Sajib, Iffat Ara Badhan, Mizu Ahmed, and Moumita Yasmin Bushra. "SkinDisNet:
+A Comprehensive Dataset of Clinical Images and Metadata for Skin Disease Detection and Classification."
+Data in Brief, vol. 63, article 112239, 2025. doi: 10.1016/j.dib.2025.112239. Q1.
+• Rakib Hossain Sajib, Md. Rokon Mia, Prodip Kumar Sarker, Abdullah Al Noman, and Md. Arifur Rahman.
+"CANGuard: A Spatio-Temporal CNN-GRU-Attention Hybrid Architecture for Intrusion Detection in In-Vehicle
+CAN Networks." International Conference on Computer and Information Technology (ICCIT), 2025.
+doi: 10.1109/ICCIT68739.2025.11491245.
+• Md. Rokon Mia, Rakib Hossain Sajib, Abdullah Al Noman, Abir Ahmed, and B. M. Taslimul Haque. "Improving
+Fine-Grained Rice Leaf Disease Detection via Angular-Compactness Dual Loss Learning." International Conference
+on Computer and Information Technology (ICCIT), 2025. doi: 10.1109/ICCIT68739.2025.11490231.
+• Rakib Hossain Sajib, Md. Kishor Morol, Rajan Das Gupta, Mohammad Sakib Mahmood, and Shuvra Smaran Das.
+"VLAgeBench: Benchmarking Large Vision-Language Models for Zero-Shot Human Age Estimation." International
+Conference on Computer and Information Technology (ICCIT), 2025. doi: 10.1109/ICCIT68739.2025.11490216.
+• Syed Rayhan Masud, SK Muktadir Hossain, Md. Ridoy Sarkar, Mohammad Sakib Mahmood, Md. Kishor Morol,
+and Rakib Hossain Sajib. "An Explainable Ensemble Learning Framework for Crop Classification with Optimized
+Feature Pyramids and Deep Networks." International Conference on Computer and Information Technology (ICCIT),
+2025. doi: 10.1109/ICCIT68739.2025.11491657.
 
 Soft Skills
 Research Communication • Critical Thinking • Collaboration • Adaptability • Academic Writing • Time Management
